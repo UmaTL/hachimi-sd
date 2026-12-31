@@ -1,0 +1,22 @@
+{
+  "name": "UmaTL Skill Data Only",
+  "description": "Replaces skill descriptions with exact conditions and numeric values. No translations. This has becomes a legacy/backup repo, as the functionality is now built into Hachimi.",
+  "homepage": "https://github.com/UmaTL/hachimi-sd",
+  "links": [
+    [
+      "Discord",
+      "https://discord.gg/agKWcH8zJq"
+    ],
+    [
+      "Ko-fi",
+      "https://ko-fi.com/noccyu"
+    ],
+    [
+      "Patreon",
+      "https://patreon.com/noccu"
+    ]
+  ],
+  "language": "en",
+  "maintainer": "noccu",
+  "contributors": "noccu"
+}
