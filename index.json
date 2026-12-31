@@ -9,6 +9,16 @@
       "size": 892
     },
     {
+      "path": "info.json",
+      "hash": "6193798507e7f2fd646ea2cd6238463bde8e7c76ef42f4b74cddf61fed8b37a1",
+      "size": 566
+    },
+    {
+      "path": "localize_dict.json",
+      "hash": "5653bdf5d491fb9a3b2ef364108a540b0ee3a5cfe48e3ad56a32ac31355d8967",
+      "size": 124
+    },
+    {
       "path": "text_data_dict.json",
       "hash": "f87c70443a285996463e1cb0352a3ab1271724f79e92d8df33a7a32b47417e20",
       "size": 392751
