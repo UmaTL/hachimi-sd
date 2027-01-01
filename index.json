@@ -10,8 +10,8 @@
     },
     {
       "path": "info.json",
-      "hash": "6193798507e7f2fd646ea2cd6238463bde8e7c76ef42f4b74cddf61fed8b37a1",
-      "size": 566
+      "hash": "23dfaee76be3b83c09799fd85317b318205aa92b83f5c4eee7d086c436daf8d0",
+      "size": 568
     },
     {
       "path": "localize_dict.json",
@@ -20,8 +20,8 @@
     },
     {
       "path": "text_data_dict.json",
-      "hash": "f87c70443a285996463e1cb0352a3ab1271724f79e92d8df33a7a32b47417e20",
-      "size": 392751
+      "hash": "b7ad524f3c251a464ace7323225cc6599ca40a8587a41acf8b4172609b3f0028",
+      "size": 393294
     }
   ]
 }
